@@ -153,7 +153,9 @@ class DerivedStates(unittest.TestCase):
             with tempfile.TemporaryDirectory() as tmp:
                 root=Path(tmp)
                 fixture(root,n)
-                rows,counts=measured(lambda:outcomes.report(root,limit=32))
+                # Pin the stale clock to the day after the fixture approvals (at="2026-12-15"),
+                # so unexposed lessons stay active instead of ageing into stale.
+                rows,counts=measured(lambda:outcomes.report(root,limit=32,now="2026-12-16"))
                 self.assertEqual(rows["total"],n)
                 self.assertEqual(rows["skipped_records"],0)
                 by_id={r["id"]:r for r in rows["lessons"]}

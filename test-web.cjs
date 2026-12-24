@@ -28,7 +28,7 @@ server.listen(0,'127.0.0.1',async()=>{
         assert(!JSON.stringify(report).includes('private-'));
         assert.equal(report.routeSha256,sha(url));
         assert(report.checks.every(row=>row.landed===route && row.routeSha256===sha(url)));
-        await run(process.env.PYTHON||'python',['-B','-c',`
+        await run(process.env.PYTHON||(process.platform==='win32'?'python':'python3'),['-B','-c',`
 import sys
 from pathlib import Path
 from receipts import inspect_web, read

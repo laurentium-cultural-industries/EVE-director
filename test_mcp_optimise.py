@@ -25,7 +25,7 @@ import workspace_inputs
 
 HERE = Path(__file__).resolve().parent
 FFMPEG_SERVER = HERE / ".creative/ffmpeg/skills/ffmpeg-skill/mcp/server.py"
-CONTRACT = HERE.parent / "custom-skills/ffmpeg-skill/scripts/_contract.py"
+CONTRACT = bridge.FFMPEG_CONTRACT  # .creative/ffmpeg/skills/ffmpeg-skill/scripts/_contract.py
 STUDIO_STATUS_DEFAULTS = {
     "DIRECTOR_MOTION_DATA_DIR": None, "DIRECTOR_TELEMETRY": None, "DIRECTOR_OPENDESIGN": None,
     "DIRECTOR_OPENMOTION": None, "DIRECTOR_MODEL": None, "DIRECTOR_DSH_AUTH": None,

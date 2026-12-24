@@ -156,7 +156,13 @@ async function inspect(browser, width, theme, targetURL) {
     catch{return 'D:/verstak/node_modules/playwright';}
   })();
   const {chromium}=require(modulePath);
-  const browser=await chromium.launch({channel:'msedge',headless:true,downloadsPath:out});
+  // Edge where installed (Windows render desktop); otherwise the system Chrome on Linux.
+  let browser;
+  try{browser=await chromium.launch({channel:'msedge',headless:true,downloadsPath:out});}
+  catch(e){
+    if(!/msedge/i.test(e.message))throw e;
+    browser=await chromium.launch({channel:'chrome',headless:true,downloadsPath:out});
+  }
   try{
     report.browser=browser.version();
     for(const width of widths)for(const theme of themes){
