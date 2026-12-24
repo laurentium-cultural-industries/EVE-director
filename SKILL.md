@@ -3,7 +3,7 @@ name: deepseek-director
 description: Run Lexi's design, motion or code job through one existing agent team — any model, a signed-in account, an attached CLI client, or delegated subagents; no API key required — inspect the visual output, and record acceptance or a specific repair.
 ---
 
-# DeepSeek Director
+# EVE-director
 
 An agent harness: a fork and modification of the open-source DeepSeek Harness, driven by an agent (Muse, GPT, Claude, any routed model), not operated by hand — a person supervises and accepts. The name records the fork's origin, not a requirement: sign in with ChatGPT (via Codex) or another account, or use a key, as the route you choose dictates.
 

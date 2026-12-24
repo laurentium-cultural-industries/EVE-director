@@ -10,7 +10,7 @@
 
 | # | Source | What it is | How used |
 |---|---|---|---|
-| A | `~/workspace/deepseek-director/.runtime/node_modules/@deepseek-ai/` | The exact pinned npm build Director runs: **389 package directories** under `@deepseek-ai` (dsh + ~340 `dsh-*` packages + vendored `cordis`, `cordis-plugin-*`, `cosmokit`, `schemastery`, `libreoffice-kit`, …) | **Primary.** All reading was plain text viewing; nothing was executed, installed, or run. |
+| A | `~/workspace/EVE-director/.runtime/node_modules/@deepseek-ai/` | The exact pinned npm build Director runs: **389 package directories** under `@deepseek-ai` (dsh + ~340 `dsh-*` packages + vendored `cordis`, `cordis-plugin-*`, `cosmokit`, `schemastery`, `libreoffice-kit`, …) | **Primary.** All reading was plain text viewing; nothing was executed, installed, or run. |
 | B | GitHub web — `https://github.com/deepseek-ai/deepseek-harness` | Repo root page: root README in full, root file listing, repo metadata (default branch `master`, commit `5cbf6b8d614020bb10f4c1343b0f26c61a40767f` at crawl time, 48 releases / 49 tags, created 2026-08-13) | Root README + inventory of repo-only docs (AGENTS.md, SAFETY.md, CONTRIBUTING.md, BRAND_GUIDELINES.md — listed, **not** read in full) |
 | C | Docs website — `https://deepseek-harness.github.io/deepseek-harness/` | The published docs site (landed on the zh Web UI guide) | Confirms the site serves the same `docs/user/**` tree bilingually |
 | D | jsDelivr snapshot of npm package `dsh-plugin-guide@0.3.33`, path `references/official-docs/docs/cookbook/` | A vendored copy of the official docs tree, **newer than the 0.3.0-rc.2 tarball** | Supplied the two cookbook files missing from source A, read in full in zh (see §3.7, §3.8) |

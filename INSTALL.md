@@ -3,8 +3,8 @@
 For a new installation, clone the private repository and run setup from its root.
 
 ```powershell
-gh repo clone laurentium-cultural-industries/deepseek-director
-cd deepseek-director
+gh repo clone laurentium-cultural-industries/EVE-director
+cd EVE-director
 ```
 
 Keep the working installation separate from the media or site being edited. Set `DIRECTOR_WORKSPACE` to that project’s Git working directory before launching the editor. An existing deployed installation keeps its local state. Never replace an active workstation with a fresh clone.

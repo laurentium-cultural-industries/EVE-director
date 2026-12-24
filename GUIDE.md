@@ -1,4 +1,4 @@
-# DeepSeek Director 3
+# EVE-director 3
 
 **Laurentium · Operator guide · 15 December 2026**
 

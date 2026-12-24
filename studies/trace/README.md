@@ -1,6 +1,6 @@
 # One continuous trace
 
-Download **Trace.html** from the [private release](https://github.com/laurentium-cultural-industries/deepseek-director/releases/latest), or run `python build.py` in this folder and open **Trace.html** in a current browser. The file contains the art, controls, typefaces and font licences. It works offline. No build step or model key is required.
+Download **Trace.html** from the [private release](https://github.com/laurentium-cultural-industries/EVE-director/releases/latest), or run `python build.py` in this folder and open **Trace.html** in a current browser. The file contains the art, controls, typefaces and font licences. It works offline. No build step or model key is required.
 
 A bright strand leaves the turning form and docks under the active study number. The ring and the strand stop together. The same underline stays at the same coordinates when the physical controls appear. Choose 01, 02 or 03 to turn Phase into Fold or Drift. Replay restarts the film with the current study selected. The arrow keys move between studies. Space toggles playback outside a focused button. The site starts in a still state when reduced motion is enabled.
 

@@ -1,10 +1,10 @@
-# DeepSeek Director 3
+# EVE-director 3
 
 Move one idea from an interactive site into a frame-accurate film. Pick a design system, select a skill, brief an agent team and review the actual output.
 
 **What this is.** Director is an agent harness, not a human-facing app: a client that an agent drives — Muse, GPT, Claude, or any routed model — while a person supervises, reviews and accepts. It is a fork and modification of the open-source [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (dsh, pinned 0.3.0-rc.2). The driving agent works through delegated subagents, the worker port, an attached CLI client, or a native dsh team. **It does not require an API key**: sign in with an account instead — ChatGPT (via the Codex CLI), a DeepSeek Harness account, or a provider account held in the harness's OAuth credential store — or use a key for any routed provider, or a keyless local server. It runs on Linux, Windows and macOS.
 
-**[Download the private release](https://github.com/laurentium-cultural-industries/deepseek-director/releases/latest)** · [Eve editor](EVE.md) · [User guide](GUIDE.md) · [Installation](INSTALL.md) · [Creative tools](MCP.md) · [Skills](PACKS.md) · [Rendering](ENGINES.md) · [Learning](LEARNING.md)
+**[Download the private release](https://github.com/laurentium-cultural-industries/EVE-director/releases/latest)** · [Eve editor](EVE.md) · [User guide](GUIDE.md) · [Installation](INSTALL.md) · [Creative tools](MCP.md) · [Skills](PACKS.md) · [Rendering](ENGINES.md) · [Learning](LEARNING.md)
 
 ## Choose a worker
 
@@ -24,7 +24,7 @@ Plan a cut, save an assignment or send a precise frame note. Use **Open-Director
 
 ## Director 3.2 · Folio
 
-**[Watch Folio](https://github.com/laurentium-cultural-industries/deepseek-director/releases/download/v3.2.0/Folio.mp4)** · [Rebuild the film and score](studies/folio) · [Run an existing agent](HANDOFF.md) · [Review a film](CONTINUITY.md)
+**[Watch Folio](https://github.com/laurentium-cultural-industries/EVE-director/releases/download/v3.2.0/Folio.mp4)** · [Rebuild the film and score](studies/folio) · [Run an existing agent](HANDOFF.md) · [Review a film](CONTINUITY.md)
 
 Director now supports a worker you already have in a shared worktree. In this release two Codex agents made the 24-second film and its music. DeepSeek Flash wrote the thumbnail selector for the offline review page. A separate Codex job built the draggable loop comparison. The supervisor assembled the player and tested both components.
 
@@ -32,13 +32,13 @@ Download Folio-Review.html alongside the movie. Scrub to a frame, add a short co
 
 ## Director 3.1 · Iris
 
-Open **Iris.html** in the [release](https://github.com/laurentium-cultural-industries/deepseek-director/releases/latest). Press 1, 2 or 3 to change the finish and drag the timeline to inspect the motion. The [original DeepSeek code and run measurements](studies/iris) accompany the film.
+Open **Iris.html** in the [release](https://github.com/laurentium-cultural-industries/EVE-director/releases/latest). Press 1, 2 or 3 to change the finish and drag the timeline to inspect the motion. The [original DeepSeek code and run measurements](studies/iris) accompany the film.
 
 For one file use [Focus](FOCUS.md). For a complete project use **Prepare job** in the installed editor. In both paths automatic recall is limited to two approved rules with exceptions and 1,024 UTF-8 bytes in total. The [memory guide](LEARNING.md) explains approval and rollback.
 
 ## Earlier studies
 
-Open **Tide.html** from [Releases](https://github.com/laurentium-cultural-industries/deepseek-director/releases/latest). Choose 04 and press Replay. The motion becomes the selected control. The earlier [Trace](studies/trace) includes the renderer for the original three studies. [Tide](studies/tide) adds a fourth, with its own mobile and timing checks.
+Open **Tide.html** from [Releases](https://github.com/laurentium-cultural-industries/EVE-director/releases/latest). Choose 04 and press Replay. The motion becomes the selected control. The earlier [Trace](studies/trace) includes the renderer for the original three studies. [Tide](studies/tide) adds a fourth, with its own mobile and timing checks.
 
 ## Quick start
 

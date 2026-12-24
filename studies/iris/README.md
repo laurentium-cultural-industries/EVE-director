@@ -1,6 +1,6 @@
 # Iris
 
-Open **Iris.html** from [Releases](https://github.com/laurentium-cultural-industries/deepseek-director/releases/latest). Drag the timeline, switch metal at a fixed pose, or press F to expand the sculpture. See [controls](CONTROLS.md).
+Open **Iris.html** from [Releases](https://github.com/laurentium-cultural-industries/EVE-director/releases/latest). Drag the timeline, switch metal at a fixed pose, or press F to expand the sculpture. See [controls](CONTROLS.md).
 
 ## What the agent made
 

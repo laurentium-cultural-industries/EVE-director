@@ -2,7 +2,7 @@
 
 A 24-second identity film for Laurentium Cultural Industries. Listen for the page turns that grow into the pulse of the score. Watch the red I in FOLIO as it becomes the travelling stripe and resolves into the mark.
 
-[Watch the Windows master](https://github.com/laurentium-cultural-industries/deepseek-director/releases/download/v3.2.0/Folio.mp4) · [Open the offline review after downloading](https://github.com/laurentium-cultural-industries/deepseek-director/releases/download/v3.2.0/Folio-Review.html) · [Get the production files](https://github.com/laurentium-cultural-industries/deepseek-director/releases/download/v3.2.0/Folio-Source.zip)
+[Watch the Windows master](https://github.com/laurentium-cultural-industries/EVE-director/releases/download/v3.2.0/Folio.mp4) · [Open the offline review after downloading](https://github.com/laurentium-cultural-industries/EVE-director/releases/download/v3.2.0/Folio-Review.html) · [Get the production files](https://github.com/laurentium-cultural-industries/EVE-director/releases/download/v3.2.0/Folio-Source.zip)
 
 ## What ran on 15 December 2026
 

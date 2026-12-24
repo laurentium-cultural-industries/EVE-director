@@ -5,7 +5,7 @@
 ## Provenance — what was actually read
 
 - **PRIMARY SOURCE (local package):** the complete installed build Director pins —
-  `~/workspace/deepseek-director/.runtime/node_modules/@deepseek-ai/`, i.e. `@deepseek-ai/dsh@0.3.0-rc.2`
+  `~/workspace/EVE-director/.runtime/node_modules/@deepseek-ai/`, i.e. `@deepseek-ai/dsh@0.3.0-rc.2`
   (`.runtime/package.json` pins exactly `"@deepseek-ai/dsh": "0.3.0-rc.2"`) plus its ~340 sibling
   `@deepseek-ai/*` packages. Every package ships **both** compiled `lib/` and the original TypeScript
   `src/`; all citations below are to `src/` files read end-to-end unless noted. Below, `R/` =

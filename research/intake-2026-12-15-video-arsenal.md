@@ -1,6 +1,6 @@
 # Intake survey — video arsenal candidates, 2026-12-15
 
-Surveyed by the Claude Desk (intake survey) for the DeepSeek Director harness.
+Surveyed by the Claude Desk (intake survey) for the EVE-director harness.
 Every licence below was read from the repo's own LICENSE file (via the GitHub
 license API / local checkout), not from the repo blurb. Maturity = latest
 release + last push as of 2026-12-15/16 UTC. Nothing was installed; the

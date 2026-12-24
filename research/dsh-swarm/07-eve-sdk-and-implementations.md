@@ -1,7 +1,7 @@
 # 07 — Eve SDK and its two Laurentium implementations
 
 Worker leg 7 (EVE) · Research swarm for the "ultimate design harness" inside Director
-(`~/workspace/deepseek-director`, a fork/modification of deepseek-ai/deepseek-harness, hereafter **dsh/Director**)
+(`~/workspace/EVE-director`, a fork/modification of deepseek-ai/deepseek-harness, hereafter **dsh/Director**)
 Date of inspection: 2026-12-15 · Read-only; no agent was run, no code executed from these repos.
 
 > **Naming trap, read first.** There are *three different things* all called "Eve" in this tree, and most
@@ -11,10 +11,10 @@ Date of inspection: 2026-12-15 · Read-only; no agent was run, no code executed 
 >    a filesystem-first framework for *durable backend agents*. Sessions are workflows; they survive
 >    crashes, redeploys and days-long human waits.
 > 2. **Eve Harness (the kit)** — Laurentium's own local SDK in
->    `~/workspace/deepseek-director/.creative/eve/eve-kit/`: a *project assembler* over 22 pinned Eve
+>    `~/workspace/EVE-director/.creative/eve/eve-kit/`: a *project assembler* over 22 pinned Eve
 >    templates. Its tools are also named `eve_*`, but `eve_run` there means "compile files locally,
 >    no model call". It is **not** the framework.
-> 3. **Eve Mix** — Laurentium's second kit in `~/workspace/deepseek-director/.creative/eve/tools/eve/`
+> 3. **Eve Mix** — Laurentium's second kit in `~/workspace/EVE-director/.creative/eve/tools/eve/`
 >    (`@laurentium/eve-kit`): brief → template/design match → native Eve starter + React panel.
 >    Its `eve_run` is *also* a local, model-free pipeline, with a **different input schema** from (2).
 >
@@ -32,13 +32,13 @@ Date of inspection: 2026-12-15 · Read-only; no agent was run, no code executed 
 | Bundled, version-matched framework docs (authority for 1.11.0) | `~/workspace/tools/eve-rig/verstak-eve-agent/node_modules/eve/docs/` — `README.md`, `concepts/execution-model-and-durability.mdx`, `concepts/sessions-runs-and-streaming.md`, `concepts/state.md`, `human-in-the-loop.md`, `schedules.mdx`, `dynamic-schedules.mdx`, `agent-config.md`, `skills.mdx`, `subagents/index.mdx`, `tools/index.mdx`, `tools/workflows.mdx`, `connections/mcp.mdx`, `channels/mcp.mdx`, `memory/index.mdx` |
 | Official docs site | https://eve.dev/docs (Getting Started, crawled 2026-12-16) — matches the bundled docs' model |
 | Context7 | Resolved `eve` → `/vercel/eve` (8,901 snippets, High reputation, benchmark 73.13); `query-docs` returned the upstream `docs/tools/workflows.mdx`, `docs/tools/human-in-the-loop.md` and `docs/concepts/state.md` excerpts from github.com/vercel/eve — consistent with the bundled 1.11.0 docs. Route: `~/workspace/custom-connectors/custom.context7/CONNECTOR.md` |
-| Director's Eve doc | `~/workspace/deepseek-director/EVE.md` (15 Dec 2026) |
-| Director Eve runtime agent (framework consumer #2) | `~/workspace/deepseek-director/.creative/eve/runtime/` — `package.json`, `agent/agent.ts`, `agent/instructions.md`, `agent/channels/{eve,mcp}.ts`, `agent/sandbox.ts`, `agent/tools/{design,recipe,template,schedule_cut,director_cue}.ts`, `agent/lib/{contract,index,director_cue}.ts`, `agent/skills/{director-studio,eve-composition,film-reverse}.md` |
-| Eve Harness kit | `~/workspace/deepseek-director/.creative/eve/eve-kit/` — `README.md`, `MCP.md`, `HTTP.md`, `SKILL.md`, `web/contract.mjs` (tool registry), `native/README.md`, `mcp.mjs` |
-| Eve Mix kit | `~/workspace/deepseek-director/.creative/eve/tools/eve/` — `README.md`, `AGENTS.md`, `package.json`, `src/actions.ts`, `src/client.ts`, `src/native/{actions,runtime}.ts`, `src/transport/{http,mcp}.ts` |
-| Director assembly glue | `~/workspace/deepseek-director/eve.mjs`, `eve_install.py`, `Setup-Eve.cmd`, `Start-Eve.cmd`, `full/agent-host.mjs`, `full/start.mjs` |
-| Composed dsh config (the wiring that actually reaches jobs) | `~/workspace/deepseek-director/.state/director.mcp.json`, `~/workspace/deepseek-director/.state/effective.patch.yml` (= `director-native.patch.yml` modulo model route), and the home patch `~/.dsh/cordis.patch.yml` (Context7 only — *no* Eve in it) |
-| Director plugin skill | `~/workspace/deepseek-director/plugin/skills/eve-composition/SKILL.md` (+ `film-reverse`) |
+| Director's Eve doc | `~/workspace/EVE-director/EVE.md` (15 Dec 2026) |
+| Director Eve runtime agent (framework consumer #2) | `~/workspace/EVE-director/.creative/eve/runtime/` — `package.json`, `agent/agent.ts`, `agent/instructions.md`, `agent/channels/{eve,mcp}.ts`, `agent/sandbox.ts`, `agent/tools/{design,recipe,template,schedule_cut,director_cue}.ts`, `agent/lib/{contract,index,director_cue}.ts`, `agent/skills/{director-studio,eve-composition,film-reverse}.md` |
+| Eve Harness kit | `~/workspace/EVE-director/.creative/eve/eve-kit/` — `README.md`, `MCP.md`, `HTTP.md`, `SKILL.md`, `web/contract.mjs` (tool registry), `native/README.md`, `mcp.mjs` |
+| Eve Mix kit | `~/workspace/EVE-director/.creative/eve/tools/eve/` — `README.md`, `AGENTS.md`, `package.json`, `src/actions.ts`, `src/client.ts`, `src/native/{actions,runtime}.ts`, `src/transport/{http,mcp}.ts` |
+| Director assembly glue | `~/workspace/EVE-director/eve.mjs`, `eve_install.py`, `Setup-Eve.cmd`, `Start-Eve.cmd`, `full/agent-host.mjs`, `full/start.mjs` |
+| Composed dsh config (the wiring that actually reaches jobs) | `~/workspace/EVE-director/.state/director.mcp.json`, `~/workspace/EVE-director/.state/effective.patch.yml` (= `director-native.patch.yml` modulo model route), and the home patch `~/.dsh/cordis.patch.yml` (Context7 only — *no* Eve in it) |
+| Director plugin skill | `~/workspace/EVE-director/plugin/skills/eve-composition/SKILL.md` (+ `film-reverse`) |
 
 ---
 
@@ -271,7 +271,7 @@ trimmed-tool pattern, and nothing about durability, because nothing it does is l
 
 ### 3.2 Director's Eve runtime — the supervisor pattern
 
-`~/workspace/deepseek-director/.creative/eve/runtime/` (generated/scaffolded by Director's
+`~/workspace/EVE-director/.creative/eve/runtime/` (generated/scaffolded by Director's
 `full/prepare.mjs` + `full/build.mjs`; launched by `full/agent-host.mjs`, which spawns
 `node_modules/eve/bin/eve.js dev --host 127.0.0.1 --port 49183 --no-ui --no-default-extensions`
 with cwd = the runtime dir, or a disposable copy with a local test-model fixture for the SDK test —
@@ -450,7 +450,7 @@ deep-equal round-trips) as the acceptance layer underneath.
 1. **Filesystem-first agent definitions, name-from-path.** Adopt Eve's layout wholesale for the
    design harness's own agents: `agent.ts` + `instructions.md` + one file per tool/skill/subagent/
    schedule. It makes an agent diffable, reviewable and copyable — Director's runtime agent is 4
-   tools + 3 skills + 2 channels and fits on one screen. (`~/workspace/deepseek-director/.creative/eve/runtime/agent/`)
+   tools + 3 skills + 2 channels and fits on one screen. (`~/workspace/EVE-director/.creative/eve/runtime/agent/`)
 2. **Session/turn/step checkpointing as the job contract.** Specify design jobs the way
    `execution-model-and-durability.mdx` does: completed steps replay, interrupted steps re-run,
    started tool calls don't silently re-run, recovery is *not* exactly-once so every side-effecting
