@@ -142,7 +142,7 @@ def cmd_start(folder,j,run):
     if overlay.is_file() and overlay.read_text(encoding="utf8").startswith("# DeepSeek Director overlay"):
         effort="director-max"
     args=["start","dsh",j["id"],"--cwd",j["cwd"],"--brief",folder/"brief.md","--model",
-          "deepseek-flash","--team","--effort",effort]
+          "deepseek-v4.1-flash-1214","--team","--effort",effort]
     if j["selfmod"]: args.append("--selfmod")
     mdl(*args)
     return 0

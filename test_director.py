@@ -77,7 +77,7 @@ class Workflow(unittest.TestCase):
         with patch.object(d,"mdl") as m:
             self.go("start","cut")
             self.assertEqual(m.call_args.args,("start","dsh","cut","--cwd",str(self.cwd),
-                "--brief",self.job/"brief.md","--model","deepseek-flash","--team","--effort","max"))
+                "--brief",self.job/"brief.md","--model","deepseek-v4.1-flash-1214","--team","--effort","max"))
             self.fake()
             with self.assertRaises(ValueError): self.go("start","cut")
             self.go("resume","cut","repair")
