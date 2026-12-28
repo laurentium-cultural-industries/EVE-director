@@ -1,0 +1,123 @@
+{
+  "window": {
+    "start": "2026-11-28",
+    "end": "2026-12-27",
+    "inclusive": true
+  },
+  "scope": "Selected dated changes in upstream release notes, issues and proposals. Undated entries are API references and examples. Open reports document upstream observations at review time.",
+  "method": "Official documentation, web search, repository APIs, installed package guides and local integration tests. This was a direct-source review.",
+  "rows": [
+    {
+      "date": "2026-12-27",
+      "status": "release",
+      "title": "Eve 1.29.0",
+      "url": "https://eve.dev/changelog",
+      "decision": "Eve fixed search handling for several writing systems and added schedule occurrence context. The lockfile fixes the tested release. Validate multilingual cues by grapheme boundaries."
+    },
+    {
+      "date": "2026-12-27",
+      "status": "open report",
+      "title": "Eve 8370",
+      "url": "https://github.com/vercel/eve/issues/8370",
+      "decision": "Embedded durable tools have a reported driver failure. Keep immediate tools in Eve. Start the collector in a Workflow-enabled host and exercise it through the Workflow test plugin."
+    },
+    {
+      "date": "2026-12-26",
+      "status": "open proposal",
+      "title": "Eve 8353",
+      "url": "https://github.com/vercel/eve/pull/8353",
+      "decision": "A Board change proposes checking claim state at settlement. This extension makes no claim, merge or settlement decisions."
+    },
+    {
+      "date": "2026-12-27",
+      "status": "open report",
+      "title": "Workflow 6266",
+      "url": "https://github.com/vercel/workflow/issues/6266",
+      "decision": "A reported test helper misses some hooks beyond the first page. Use one cut-wide inbox. Integration tests also exercise immediate delivery through the atomic admission API."
+    },
+    {
+      "date": "2026-12-27",
+      "status": "open report",
+      "title": "AI SDK 26840",
+      "url": "https://github.com/vercel/ai/issues/26840",
+      "decision": "Some generated tool signatures can lose enum information with complex unions. Use strict runtime schemas and negative tests at the transport boundary."
+    },
+    {
+      "date": null,
+      "status": "guide",
+      "title": "Eve tools",
+      "url": "https://eve.dev/docs/tools/workflows",
+      "decision": "Use typed synchronous-result tools for local calculations. Long waits belong to a separately tested workflow."
+    },
+    {
+      "date": null,
+      "status": "guide",
+      "title": "Eve MCP",
+      "url": "https://eve.dev/docs/channels/mcp",
+      "decision": "Publish only the five bounded tools. Use local development auth and disable agent invocations on this channel. Production requires separate authentication."
+    },
+    {
+      "date": null,
+      "status": "guide",
+      "title": "Workflow admission",
+      "url": "https://workflow-sdk.dev/docs/api-reference/workflow-api/start",
+      "decision": "Attach an atomic start hook to a saved ticket. Reuse the same ticket across uncertain start responses and recover the existing run when admission conflicts."
+    },
+    {
+      "date": null,
+      "status": "guide",
+      "title": "Workflow hooks",
+      "url": "https://workflow-sdk.dev/docs/api-reference/workflow/create-hook",
+      "decision": "Scope the hook lifetime to collection. A host-authenticated principal and an assignment check precede each resume."
+    },
+    {
+      "date": null,
+      "status": "guide",
+      "title": "Workflow delivery",
+      "url": "https://workflow-sdk.dev/docs/api-reference/workflow-api/resume-hook",
+      "decision": "A delivery call may be retried after an uncertain response. Deduplicate matching receipts in the run and fail on conflicting shot digests."
+    },
+    {
+      "date": null,
+      "status": "guide",
+      "title": "AI SDK tools",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling",
+      "decision": "Share the input schema and executor between the model host, browser registry and MCP server. Test a direct AI SDK call."
+    },
+    {
+      "date": null,
+      "status": "guide",
+      "title": "DeepSeek provider",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/deepseek",
+      "decision": "Use the existing Director model configuration. Separate transport discovery and contract tests from optional model execution."
+    },
+    {
+      "date": null,
+      "status": "guide",
+      "title": "WebMCP changes",
+      "url": "https://developer.chrome.com/docs/ai/webmcp/updates",
+      "decision": "Register asynchronously on document.modelContext. Dispose the registration group together. Direct local calls work when the API is absent."
+    },
+    {
+      "date": null,
+      "status": "guide",
+      "title": "FFmpeg framehash",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html#framehash",
+      "decision": "Compare raw decoded frame packets by their shot-local positions. Also check metadata and timing because frame bytes alone cannot identify a different display transform."
+    },
+    {
+      "date": null,
+      "status": "example",
+      "title": "Board factory",
+      "url": "https://github.com/vercel/eve/tree/8aa7879483840cd627bbb472212cf8ee42823250/apps/templates/eve-board-factory-template",
+      "decision": "Assign clear ownership at the job boundary. Keep film evidence outside the shared queue."
+    },
+    {
+      "date": null,
+      "status": "example",
+      "title": "Portable bundle",
+      "url": "https://github.com/vercel/eve/tree/8aa7879483840cd627bbb472212cf8ee42823250/examples/portable-bundle",
+      "decision": "Separate portable core operations from server-only adapters. Bundle only the local calculation tools for browser use."
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "schema": "director.conform-map/1",
+  "files": [
+    {
+      "path": "README.md",
+      "group": "Workspace",
+      "usage": "Entry point for a two-shot exercise, CLI syntax and limits. Start here before running a real conform."
+    },
+    {
+      "path": ".gitignore",
+      "group": "Workspace",
+      "usage": "Excludes installed dependencies, generated builds, review media and local Workflow state. Keep original media outside the checkout."
+    },
+    {
+      "path": "package.json",
+      "group": "Workspace",
+      "usage": "Pins the host and script interface. Use npm run check for the end-to-end test suite."
+    },
+    {
+      "path": "package-lock.json",
+      "group": "Workspace",
+      "usage": "Locks the dependency graph and package integrity values for npm ci."
+    },
+    {
+      "path": "tsconfig.json",
+      "group": "Workspace",
+      "usage": "Checks Node ESM, erasable TypeScript and strict types without emitting code. Run npm run typecheck."
+    },
+    {
+      "path": "vitest.config.ts",
+      "group": "Workspace",
+      "usage": "Loads the Workflow compiler against src so integration tests exercise actual resumable runs."
+    },
+    {
+      "path": "fixtures/cut.json",
+      "group": "Workspace",
+      "usage": "A 24-frame Director source with an edit at frame 9. Use it for the first assembly and boundary tests."
+    },
+    {
+      "path": "src/.gitignore",
+      "group": "Workspace",
+      "usage": "Keeps local compiler work files out of the tracked source tree."
+    },
+    {
+      "path": "agent/agent.ts",
+      "group": "Agent interfaces",
+      "usage": "Configures Director's DeepSeek model and disables default tools. Use a separate provider account only when invoking a model."
+    },
+    {
+      "path": "agent/instructions.md",
+      "group": "Agent interfaces",
+      "usage": "Defines how the agent names frames, treats untrusted text and escalates screening to the host."
+    },
+    {
+      "path": "agent/channels/mcp.ts",
+      "group": "Agent interfaces",
+      "usage": "Names the five published tools, selects local authentication and disables remote agent calls. Start with npm run dev."
+    },
+    {
+      "path": "agent/tools/conform_captions.ts",
+      "group": "Agent interfaces",
+      "usage": "Publishes the cue alignment action. Use it to find a cut during speech."
+    },
+    {
+      "path": "agent/tools/conform_changes.ts",
+      "group": "Agent interfaces",
+      "usage": "Publishes the edit comparison action. Use it to locate moved shots and plan fresh samples."
+    },
+    {
+      "path": "agent/tools/conform_clock.ts",
+      "group": "Agent interfaces",
+      "usage": "Publishes the timeline action. Use it to map each shot onto absolute frame numbers."
+    },
+    {
+      "path": "agent/tools/conform_collect.ts",
+      "group": "Agent interfaces",
+      "usage": "Publishes receipt collection. Use it to list missing shots before staging."
+    },
+    {
+      "path": "agent/tools/conform_route.ts",
+      "group": "Agent interfaces",
+      "usage": "Publishes note routing. Use it to prepare shot-specific corrections for Director."
+    },
+    {
+      "path": "src/actions.ts",
+      "group": "Agent interfaces",
+      "usage": "Owns the shared action names, request schemas, annotations and callable handlers. Add or change a tool here first."
+    },
+    {
+      "path": "src/ai.ts",
+      "group": "Agent interfaces",
+      "usage": "Wraps each local action as an AI SDK tool. Import conformTools into a model host."
+    },
+    {
+      "path": "src/webmcp.ts",
+      "group": "Agent interfaces",
+      "usage": "Registers tools on a browser registry. Retain the returned disposer for navigation and error recovery."
+    },
+    {
+      "path": "src/browser.ts",
+      "group": "Agent interfaces",
+      "usage": "Defines the standalone module's exports. Browser imports stop at pure functions."
+    },
+    {
+      "path": "bundle.mjs",
+      "group": "Agent interfaces",
+      "usage": "Builds a self-contained ESM file including Zod's license. Run npm run browser."
+    },
+    {
+      "path": "src/cli.ts",
+      "group": "Production",
+      "usage": "Routes local arguments, prints machine-readable output and sets exit codes. Start with --help."
+    },
+    {
+      "path": "src/clock.ts",
+      "group": "Production",
+      "usage": "Checks timing, adapts planner and Director exports, hashes clocks and emits subtitles. Use partition to find shot-local offsets."
+    },
+    {
+      "path": "src/captions.ts",
+      "group": "Production",
+      "usage": "Checks word timing and grapheme rates. Inspect the returned cut positions on the master."
+    },
+    {
+      "path": "src/clicks.ts",
+      "group": "Production",
+      "usage": "Matches source media, browser records and optional Foley cues. Use clicks to check demonstration evidence offline."
+    },
+    {
+      "path": "src/receipts.ts",
+      "group": "Production",
+      "usage": "Validates shot declarations and orders them by the clock. Use collect to catch gaps and conflicting retries."
+    },
+    {
+      "path": "src/coordinator.ts",
+      "group": "Production",
+      "usage": "Reserves a cut-wide assignment, admits one Workflow run and checks authenticated shot ownership before submission."
+    },
+    {
+      "path": "src/workflow.ts",
+      "group": "Production",
+      "usage": "Receives out-of-order deliveries through one scoped hook. Use the result or the missing ID list in the host."
+    },
+    {
+      "path": "src/media.ts",
+      "group": "Production",
+      "usage": "Measures files, locks selected inputs, assembles SDR reviews and screens mastered media. Use bind, render or screen."
+    },
+    {
+      "path": "src/compare.ts",
+      "group": "Production",
+      "usage": "Matches decoded frames by shot and position. Pass allowed shot IDs to compare for a restricted edit."
+    },
+    {
+      "path": "src/route.ts",
+      "group": "Production",
+      "usage": "Binds notes to a film and creates Director correction packets. Review each target before dispatch."
+    },
+    {
+      "path": "src/retake.ts",
+      "group": "Production",
+      "usage": "Splits keyframed MP4s and validates packet-copy revisions. Use split and retake to preserve sound and unaffected frames."
+    },
+    {
+      "path": "src/guides.ts",
+      "group": "Production",
+      "usage": "Scans installed SDK guides locally, returning ranked paths or paired digest catalogs. Use guides or catalog."
+    },
+    {
+      "path": "test/contracts.test.ts",
+      "group": "Checks",
+      "usage": "Exercises valid and invalid clocks, recipes, caption timing, worker routing, browser registration and AI SDK calls. Run npm test."
+    },
+    {
+      "path": "test/guides.test.ts",
+      "group": "Checks",
+      "usage": "Checks a known SDK reference and both guide catalog formats against installed files. Run npm test."
+    },
+    {
+      "path": "test/media.test.ts",
+      "group": "Checks",
+      "usage": "Encodes and decodes real fixtures, submits a Director job and rejects stale, out-of-scope and inconsistent inputs. Run npm test."
+    },
+    {
+      "path": "test/workflow.integration.ts",
+      "group": "Checks",
+      "usage": "Drives real SDK runs through retry, conflict, timeout and ownership scenarios. Run npm run integration."
+    },
+    {
+      "path": "test/mcp.ts",
+      "group": "Checks",
+      "usage": "Starts Eve on loopback and invokes all five MCP tools, including malformed input. Run npm run smoke."
+    },
+    {
+      "path": "test/native.mjs",
+      "group": "Checks",
+      "usage": "Uses Director's temporary DeepSeek profile and the native MCP client to discover the Eve endpoint. Run npm run native."
+    },
+    {
+      "path": "test/rehearse.ts",
+      "group": "Checks",
+      "usage": "Runs a complete delivery through a temporary local Workflow world and compares against the synchronous collector. Run npm run rehearse."
+    },
+    {
+      "path": "docs/browser.md",
+      "group": "Reference",
+      "usage": "Shows how to mount, call and remove the browser tools. Consult for the input and return shapes."
+    },
+    {
+      "path": "docs/collection.md",
+      "group": "Reference",
+      "usage": "Describes authenticated delivery, early arrivals, conflict handling and private ticket storage."
+    },
+    {
+      "path": "docs/retake.md",
+      "group": "Reference",
+      "usage": "Walks through splitting the master, replacing selected shots, reviewing and undoing the revision."
+    },
+    {
+      "path": "docs/research.md",
+      "group": "Reference",
+      "usage": "Explains the upstream evidence behind the tool, workflow and screening decisions."
+    },
+    {
+      "path": "docs/research.json",
+      "group": "Reference",
+      "usage": "Records the review window, source status, URL and associated decision for programmatic reuse."
+    },
+    {
+      "path": "docs/map.md",
+      "group": "Reference",
+      "usage": "Connects interfaces to their owning files and gives an entry point for each part of the extension."
+    },
+    {
+      "path": "docs/map.json",
+      "group": "Reference",
+      "usage": "Supplies the same annotations by file path to agents that cannot render the diagram."
+    }
+  ]
+}

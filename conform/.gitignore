@@ -1,0 +1,12 @@
+.eve/
+.output/
+.local/
+.swc/
+.workflow*/
+node_modules/
+coverage/
+*.mp4
+*.wav
+*.jpg
+*.png
+dist/

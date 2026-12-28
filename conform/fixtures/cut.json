@@ -1,0 +1,9 @@
+{
+  "schema": "director.cut/1",
+  "fps": 24,
+  "durationInFrames": 24,
+  "sequences": [
+    { "scene": "Low tide", "from": 0, "durationInFrames": 9, "endExclusive": 9 },
+    { "scene": "Return", "from": 9, "durationInFrames": 15, "endExclusive": 24 }
+  ]
+}

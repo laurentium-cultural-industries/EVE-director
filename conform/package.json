@@ -1,0 +1,38 @@
+{
+  "name": "@laurentium/conform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Frame-exact assembly, evidence and shot-level correction routing for Director.",
+  "engines": {
+    "node": ">=24.2.0"
+  },
+  "scripts": {
+    "cli": "node src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "integration": "cd src && vitest run --config ../vitest.config.ts",
+    "build": "eve build",
+    "check": "npm run typecheck && npm test && npm run integration && npm run browser && npm run build && npm run smoke",
+    "smoke": "node test/mcp.ts",
+    "browser": "node bundle.mjs",
+    "native": "node test/mcp.ts --native",
+    "dev": "eve dev --no-ui --no-default-extensions --host 127.0.0.1 --port 3027",
+    "rehearse": "node test/rehearse.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/deepseek": "3.0.105",
+    "ai": "7.1.21",
+    "eve": "1.29.0",
+    "workflow": "5.13.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@workflow/vitest": "5.0.28",
+    "esbuild": "0.28.2",
+    "typescript": "6.0.3",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
